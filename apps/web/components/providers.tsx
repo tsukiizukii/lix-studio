@@ -1,20 +1,10 @@
 "use client";
 
-import { ThemeProvider as NextThemesProvider } from "next-themes";
 import * as React from "react";
 import { createContext, useState } from "react";
 
 export function Providers({ children }: { children: React.ReactNode }) {
-  return (
-    <NextThemesProvider
-      attribute="class"
-      enableSystem
-      disableTransitionOnChange
-      enableColorScheme
-    >
-      <ScrollProvider>{children}</ScrollProvider>
-    </NextThemesProvider>
-  );
+  return <ScrollProvider>{children}</ScrollProvider>;
 }
 
 // ================================================================
